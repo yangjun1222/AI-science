@@ -1,0 +1,6 @@
+{
+  "name": "Aetheris EIS — Electronic Information Scientific Research Studio",
+  "description": "End-to-end scientific research workbench for Electronic Information engineering: hot topic discovery, 10-paper literature synthesis, V2X & embedded simulation environment architecture, closed-loop experimental optimization, and IEEE PDF manuscript compilation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
